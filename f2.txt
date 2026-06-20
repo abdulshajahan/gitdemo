@@ -1,1 +1,2 @@
 sencond file in git demo
+sencond file in git demo line2
